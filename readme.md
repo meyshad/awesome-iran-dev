@@ -152,6 +152,7 @@ Shaparak IPG integrations for ZarinPal, IDPay, Mellat, Saman, Pasargad and other
 - [Kavenegar](https://kavenegar.com) - SMS, OTP and voice call API.
 - [Ghasedak](https://ghasedak.me) - SMS and OTP API.
 - [SMS.ir](https://sms.ir) - Bulk SMS and verification code API.
+- [Faraz SMS](https://farazsms.com) - SMS and OTP API.
 
 ## Maps and Geographic Data
 
